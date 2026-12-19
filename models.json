@@ -1,0 +1,46 @@
+{
+  "_source": {
+    "page": "https://learn.microsoft.com/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability#model-retirement-lifecycle",
+    "captured": "2026-12-18",
+    "note": "Snapshot of the published retirement tables on the date above. Microsoft changes these. Re-read the page before you act on a date; this file is a convenience, not an authority."
+  },
+  "policy": {
+    "available_from_ga_months": 6,
+    "notice_days": 60,
+    "applies_to": "Eligible generally available (GA) models. Not preview or experimental models.",
+    "caveat": "Microsoft 'aims to' give the notice. Security, compliance, legal, capacity or a provider's own retirement can shorten it."
+  },
+  "retiring": [
+    {"model": "Claude Sonnet 4.6", "provider": "Anthropic", "ga": "2026-08-07", "retires": "2027-02-01", "replacement": "Claude Sonnet 5.5"},
+    {"model": "GPT-6 Sol",         "provider": "OpenAI",    "ga": "2026-10-09", "retires": "2027-02-15", "replacement": "GPT-6.2 Sol"},
+    {"model": "Claude Opus 5",     "provider": "Anthropic", "ga": "2026-08-07", "retires": "2027-02-15", "replacement": "Claude Opus 5.5"},
+    {"model": "Claude Opus 4.8",   "provider": "Anthropic", "ga": "2026-08-07", "retires": "2027-02-15", "replacement": "Claude Opus 5.5"},
+    {"model": "Claude Sonnet 5",   "provider": "Anthropic", "ga": "2026-08-07", "retires": "2027-02-15", "replacement": "Claude Sonnet 5.5"}
+  ],
+  "retired": [
+    {"model": "GPT-5.5 Chat",       "provider": "OpenAI",  "retired": "2026-10-31", "replacement": "GPT-6 Luna"},
+    {"model": "GPT-5 Chat",         "provider": "OpenAI",  "retired": "2026-11-12", "replacement": "GPT-6 Luna",
+     "exceptions": "FedRAMP environments keep it until further notice. Australia, India, Singapore and the United Kingdom keep it for a limited time where cross-region data movement is off."},
+    {"model": "GPT-5.6 Sol",        "provider": "OpenAI",  "retired": "2026-11-12", "replacement": "GPT-6.1 Sol"},
+    {"model": "GPT-5.6 Luna",       "provider": "OpenAI",  "retired": "2026-11-12", "replacement": "GPT-6 Luna"},
+    {"model": "Mistral Medium 3.5", "provider": "Mistral", "retired": "2026-11-30", "replacement": "Mistral Large 4"}
+  ],
+  "current": [
+    {"model": "GPT-6.3 Astra",    "provider": "OpenAI",   "ga": "2026-12-16"},
+    {"model": "GPT-6.2 Astra",    "provider": "OpenAI",   "ga": "2026-11-18"},
+    {"model": "GPT-6 Astra",      "provider": "OpenAI",   "ga": "2026-10-09"},
+    {"model": "GPT-6 Luna",       "provider": "OpenAI",   "ga": "2026-10-09"},
+    {"model": "GPT-6.2 Sol",      "provider": "OpenAI",   "ga": "2026-11-18"},
+    {"model": "GPT-6.1 Sol",      "provider": "OpenAI",   "ga": "2026-10-09"},
+    {"model": "GPT-6.1 Terra",    "provider": "OpenAI",   "ga": "2026-11-04"},
+    {"model": "GPT-5.6 Terra",    "provider": "OpenAI",   "ga": "2026-10-20"},
+    {"model": "Claude Fable 5.2", "provider": "Anthropic","ga": "2026-11-17"},
+    {"model": "Claude Fable 5.1", "provider": "Anthropic","ga": "2026-09-30"},
+    {"model": "Claude Fable 5",   "provider": "Anthropic","ga": "2026-09-04"},
+    {"model": "Claude Haiku 5.5", "provider": "Anthropic","ga": "2026-10-15"},
+    {"model": "Claude Opus 5.5",  "provider": "Anthropic","ga": "2026-10-09"},
+    {"model": "Claude Sonnet 5.5","provider": "Anthropic","ga": "2026-10-09"},
+    {"model": "Grok 4.6",         "provider": "SpaceXAI", "ga": "2026-10-27"},
+    {"model": "Mistral Large 4",  "provider": "Mistral",  "ga": "2026-12-07"}
+  ]
+}

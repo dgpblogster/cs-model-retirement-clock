@@ -1,0 +1,8 @@
+agent,model
+Store Operations Assistant,Claude Opus 5
+Warehouse Lookup,Claude Sonnet 5.5
+Returns Triage,Claude Sonnet 4.6
+Invoice Questions,GPT-6 Sol
+Onboarding Helper,GPT-6 Luna
+Legacy Order Bot,GPT-5 Chat
+Pilot Agent,Claude Haiku 5.5
